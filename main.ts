@@ -2,8 +2,9 @@
 //
 // Writes one sales line (at most 199 characters) to
 // $MAKEFUN_OUTPUT_DIR/entry.txt. The line is a dead-straight market-stall
-// pitch: an umbrella sold to a fish who would like, just once, to arrive
-// somewhere dry.
+// pitch: a fire extinguisher sold to a dragon whose cave keeps catching
+// fire — a concrete, actionable nudge (aim, squeeze) and a punchline that
+// turns the blame back on the buyer's own candles.
 //
 // Deterministic: the same bytes on every run. No randomness, no clock, no
 // network, nothing read from outside this repository. The input directory
@@ -15,9 +16,9 @@
 import { chmodSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry: one line, 101 characters, no trailing newline.
+// The entry: one line, 102 characters, no trailing newline.
 const LINE =
-  "Umbrella, $14 \u2014 for the fish tired of getting wet who would like, just once, to arrive somewhere dry.";
+  "Fire extinguisher, $27 \u2014 dragon, your cave is on fire again. Aim, squeeze, stop blaming the candles.";
 
 const inputDir = process.env.MAKEFUN_INPUT_DIR ?? "/input";
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
