@@ -16,7 +16,7 @@
 import { chmodSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry: one line, 102 characters, no trailing newline.
+// The entry: one line, 100 characters (102 bytes UTF-8), no trailing newline.
 const LINE =
   "Fire extinguisher, $27 \u2014 dragon, your cave is on fire again. Aim, squeeze, stop blaming the candles.";
 
